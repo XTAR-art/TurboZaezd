@@ -32,11 +32,11 @@ jobs:
           unzip -q FOCUS_OFFROAD_3D_v0.4_READY_TO_UPLOAD.zip -d extracted
 
       - name: Build APK
-        run: gradle -p extracted/FocusOffroad3D --no-daemon assembleDebug
+        run: gradle -p extracted --no-daemon assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Focus-Offroad-3D-APK
-          path: extracted/FocusOffroad3D/app/build/outputs/apk/debug/app-debug.apk
+          path: extracted/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
