@@ -24,7 +24,7 @@ jobs:
       - name: Extract game project
         run: |
           unzip -q TurboZaezd_Android_Project.zip -d extracted
-          cp -R extracted/TurboZaezd/. .
+          cp -R extracted/TurboZaezdAndroid/. .
 
       - name: Build APK
         run: gradle --no-daemon assembleDebug
